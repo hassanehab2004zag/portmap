@@ -7,7 +7,7 @@ name = "portmap"
 version = "1.0.0"
 description = "Which switch port is this device on? Join MAC table, interface status and ARP output into one port map, with loop and hygiene findings."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Hassan Ehab" }]
 keywords = ["networking", "cisco", "switch", "mac-address-table", "helpdesk", "network-automation"]
