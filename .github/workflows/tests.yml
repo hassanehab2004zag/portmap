@@ -1,0 +1,33 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: CLI smoke test on the sample switch
+        run: |
+          python -m portmap map \
+            --mac-table samples/sw1_mac.txt \
+            --interfaces samples/sw1_interfaces.txt \
+            --arp samples/sw1_arp.txt \
+            --switch SW1
+          python -m portmap audit \
+            --mac-table samples/sw1_mac.txt \
+            --interfaces samples/sw1_interfaces.txt \
+            --arp samples/sw1_arp.txt \
+            --allowlist samples/sw1_devices.csv

@@ -1,0 +1,14 @@
+# Known devices on SW1. Anything not listed here is reported as unknown.
+mac,label
+0018.fe00.aa11,Core switch SVI
+3c97.0e12.3344,PC-Reception
+8c16.4512.aabb,PC-Accounting-1
+e4a4.7100.ccdd,PC-Accounting-2
+3c7c.3f00.1122,Printer-1
+001b.2133.4455,PC-HR
+0050.56aa.bb01,File server
+0050.56aa.bb02,Backup server
+0023.cd00.1122,IP phone 101
+0023.cd00.1123,IP phone 102
+0023.cd00.1124,IP phone 103
+245a.4c11.8002,AP-Reception

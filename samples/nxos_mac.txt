@@ -1,0 +1,8 @@
+switch# show mac address-table
+Legend:
+        * - primary entry, G - Gateway, C - Control Plane
+   VLAN     MAC Address      Type      age     Secure NTFY Ports
+---------+-----------------+--------+---------+------+----+------------------
+*  10     001a.2b3c.4d5e   dynamic   0         F    F    Eth1/12
+*  10     0018.fe00.aa11   dynamic   10        F    F    Eth1/1
+G  -      0018.fe00.aa99   static    -         F    F    sup-eth1

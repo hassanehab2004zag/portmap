@@ -1,0 +1,16 @@
+SW1#show arp
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  10.20.10.1              4   0018.fe00.aa11  ARPA   Vlan10
+Internet  10.20.10.11            12   3c97.0e12.3344  ARPA   Vlan10
+Internet  10.20.10.12             8   8c16.4512.aabb  ARPA   Vlan10
+Internet  10.20.10.13             3   e4a4.7100.ccdd  ARPA   Vlan10
+Internet  10.20.10.14            45   3c7c.3f00.1122  ARPA   Vlan10
+Internet  10.20.10.15             7   001b.2133.4455  ARPA   Vlan10
+Internet  10.20.10.25            22   001a.2b3c.4d5e  ARPA   Vlan10
+Internet  10.20.10.26             1   18fd.74aa.bbcc  ARPA   Vlan10
+Internet  10.20.10.30             9   0050.56aa.bb01  ARPA   Vlan30
+Internet  10.20.10.31             9   0050.56aa.bb02  ARPA   Vlan30
+Internet  10.20.10.60             0   6c3b.6b99.8877  ARPA   Vlan10
+Internet  10.20.10.99             3   Incomplete      ARPA
+Internet  10.20.20.11            14   0023.cd00.1122  ARPA   Vlan20
+Internet  10.20.30.5              6   0018.fe00.aa22  ARPA   Vlan30
